@@ -16,4 +16,15 @@ useHead({
     Just look at head in the Elements tab in your devtools and you'll see the
     issue.
   </header>
+
+  You'll see the following.
+
+  <pre>
+  &lt;meta name="duplicated-issue" content&gt;
+  </pre>
+
+  But it should be:
+  <pre>
+  &lt;meta name="duplicated-issue" content="true"&gt;
+  </pre>
 </template>
